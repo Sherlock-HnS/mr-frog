@@ -63,6 +63,7 @@ end
 pk_pills.packStart("Mr Frog", "AnalogHorrorPills_blastnit_mr_frog", "pills/pill_blast_sider.png")
 pk_pills.register('pill_mr_frog', {
     printName = 'Mr Frog',
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     model = "models/blast/mrfrog.mdl",
 
     abilities = {
